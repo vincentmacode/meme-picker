@@ -7,10 +7,13 @@ Pick how you're feeling and get a matching cat meme. You can choose still images
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-F7DF1E?logo=javascript&logoColor=black)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![Live demo](https://img.shields.io/badge/demo-live-00C7B7?logo=netlify&logoColor=white)](https://purfect-meme-picker.netlify.app/)
 
-[Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
+[Live demo](https://purfect-meme-picker.netlify.app/) · [Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
 
-![The Meme Picker with a list of emotions, an animated-GIFs-only checkbox and a Get Image button](docs/screenshot.png)
+**▶ [Try it live at purfect-meme-picker.netlify.app](https://purfect-meme-picker.netlify.app/)**. There's nothing to install: open the link and start picking.
+
+[![The Meme Picker with a list of emotions, an animated-GIFs-only checkbox and a Get Image button](docs/screenshot.png)](https://purfect-meme-picker.netlify.app/)
 
 ---
 
@@ -73,6 +76,8 @@ Then open <http://localhost:8000> for Python, or the URL that `serve` prints.
 
 ## Usage
 
+Open the [live demo](https://purfect-meme-picker.netlify.app/), or run it locally (see [Getting started](#getting-started)). Then:
+
 1. Choose an emotion from the list.
 2. Optionally tick **Animated GIFs only**.
 3. Click **Get Image**.
@@ -125,11 +130,13 @@ A new tag in `emotionTags` appears in the emotion list automatically.
 
 ## Deployment
 
+The app is deployed on **Netlify** at <https://purfect-meme-picker.netlify.app/>.
+
 The app is fully static, so any static host works.
 
 `script.js` imports `/data.js` with a path that starts at the site root. That means:
 
-- **Netlify, Vercel and Cloudflare Pages** work as-is, because the app is served from the root of its own domain.
+- **Netlify** (used for the live demo), **Vercel** and **Cloudflare Pages** work as-is, because the app is served from the root of its own domain.
 - **GitHub Pages project sites** (`https://<your-username>.github.io/meme-picker/`) need one change first: in `script.js`, change `'/data.js'` to `'./data.js'`.
 
 ## Roadmap
